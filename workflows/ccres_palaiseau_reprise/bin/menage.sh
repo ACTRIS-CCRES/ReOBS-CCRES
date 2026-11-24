@@ -59,7 +59,7 @@ if [ $rc -eq 1 ]; then
   flag_nettoyage="$5"
 else
 # CALCUL DE YYYY A NETTOYER
-   date -d "${YYYYMM}01 2 month ago" +"%Y" >/dev/null
+   date -d "${YYYYMM}01" +"%Y" >/dev/null
    rc=$?
 # MAUVAIS YYYMM
     if [ $rc -ne 0 ]; then
@@ -68,8 +68,8 @@ else
       echo
       help
     else
-      YYYY=$(date -d "${YYYYMM}01 2 month ago" +"%Y")
-      YYYYMM=$(date -d "${YYYYMM}01 2 month ago" +"%Y%m")
+      YYYY=$(date -d "${YYYYMM}01" +"%Y")
+      YYYYMM=$(date -d "${YYYYMM}01" +"%Y%m")
     fi
 fi # if [ $rc -eq 1 ]; then
 
