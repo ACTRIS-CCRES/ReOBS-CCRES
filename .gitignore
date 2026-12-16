@@ -5,7 +5,10 @@ workflows/ccres_mensuel/bon_flow.cylc
 workflows/ccres_juelich/prod_flow.cylc
 workflows/ccres_lampedusa/prod_flow.cylc
 workflows/ccres_palaiseau/bin/prod_faire_mel_cylc.sh
-
+faire_vertical_pointing.sh
+refaire_disdro.sh
+refaire_disdro_lindenberg.sh
+ccres_labelling_tools/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
