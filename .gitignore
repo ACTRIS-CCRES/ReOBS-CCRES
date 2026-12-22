@@ -9,6 +9,7 @@ faire_vertical_pointing.sh
 refaire_disdro.sh
 refaire_disdro_lindenberg.sh
 ccres_labelling_tools/
+download.sh
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
